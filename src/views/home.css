@@ -1,0 +1,22 @@
+.home-container1 {
+  width: 100%;
+  min-height: 100vh;
+}
+ 
+.home-thq-hero-subtitle-elm {
+  width: 618px;
+  height: 95px;
+  margin-left: auto;
+}
+ 
+.home-thq-cta-footer-note-elm {
+  border: 2px dashed rgba(120, 120, 120, 0.4);
+}
+ 
+.home-container2 {
+  display: none;
+}
+ 
+.home-container3 {
+  display: contents;
+}
